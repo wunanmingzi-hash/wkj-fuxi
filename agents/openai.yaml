@@ -1,0 +1,13 @@
+interface:
+  display_name: WKJ-fuxi
+  short_description: 先核验用户上传的整本教材，再规划整册复习、多课时任务与三渠道素材
+  default_prompt: 用 $wkj-fuxi 先核验我上传的完整教材，通过后给全册覆盖图和多课时安排。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
